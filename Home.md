@@ -12,7 +12,7 @@ A tela **Home** é a pagina inicial do app **Mediaverse**, tendo como funcionali
 ### 📌 Destaques da Semana
 - Um **Card** centralizado mostra a imagem e o título do jogo em alta.
 - É mostrado uma imagem do jogo destaque
-- Abaixo da imagem o titulo
+- Abaixo da imagem um titulo
 
 ### 📂 Navegação por Categoria
 - Dois botões são usados para navegar entre seções:
