@@ -30,7 +30,6 @@ Cada item da lista inclui:
 |--------------------------|---------------------------------------------------------------------------|
 | `Scaffold`              | Estrutura base da tela                                                     |
 | `AppBar`                | Título "Jogos" com ícones de voltar e pesquisa                             |
-| `ListView`              | Lista rolável contendo os jogos                                            |
 | `Card`                  | Cada jogo é exibido em um card com sombra e bordas arredondadas            |
 | `Row`                   | Organiza a imagem, informações e o ícone de seta na horizontal             |
 | `Column`                | Organiza textos verticalmente dentro de cada item                          |
