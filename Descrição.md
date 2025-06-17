@@ -5,7 +5,7 @@ A tela de detalhes mostra as informações completas sobre o jogo selecionado da
 - Ver imagem e sinopse do jogo
 - Ler informações como produtor, gênero, data de lançamento e estúdio
 - Ver imagens do jogo
-- Acessar os links externos do trailer e do site oficial
+- Acessar o link externo do trailer
 
 
 ---
@@ -14,18 +14,17 @@ A tela de detalhes mostra as informações completas sobre o jogo selecionado da
 
 ### 🔹 AppBar
 - Ícone de voltar (`←`) para retornar à lista
-- Ícone de menu (`⋮`) para ações extras como favoritar ou compartilhar
 
 ### 🖼️ Conteúdo principal
 - **Imagem de capa** grande do jogo
-- **Título** e **descrição** detalhada
+- **Título** e **descrição**
 - Informações adicionais:
   - Produção/Desenvolvimento
   - Gênero
   - Lançamento
   - Estúdio
 - Lista horixontal de imagens do jogo
-- Botões: `Trailer` e `Site Oficial` onde o usuário é redirecionado
+- Botão: `Trailer` onde o usuário é redirecionado
 
 ---
 
