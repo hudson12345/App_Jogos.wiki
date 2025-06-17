@@ -33,7 +33,7 @@ A tela de detalhes mostra as informações completas sobre o jogo selecionado da
 | Widget                    | Função                                                                 |
 |---------------------------|------------------------------------------------------------------------|
 | `Scaffold`                | Estrutura da tela                                                      |
-| `AppBar`                  | Barra superior com título e ações                                      |
+| `AppBar`                  | Barra superior com título da pagina e ações                            |
 | `Column`                  | Organiza os elementos verticalmente                                    |
 | `Card`                    | Destaque visual para o conteúdo principal                              |
 | `Image.network`           | Exibe a imagem principal do jogo                                       |
