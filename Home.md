@@ -29,7 +29,7 @@ principais widgets usados para montar a interface no Flutter:
 | Widget             | Pra que serve                                                 |
 |--------------------|---------------------------------------------------------------|
 | `MaterialApp`       | É a base da aplicação Flutter                                |
-| `Scaffold`          | Estrutura geral da tela — como um esqueleto                  |
+| `Scaffold`          | Estrutura geral da tela                                      |
 | `AppBar`            | A barra no topo com o título do app                          |
 | `Center`            | Centraliza os elementos na tela                              |
 | `Column`            | Organiza os elementos verticalmente                          |
