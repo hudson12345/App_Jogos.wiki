@@ -35,7 +35,7 @@ principais widgets usados para montar a interface no Flutter:
 | `Column`            | Organiza os elementos verticalmente                          |
 | `Expanded`          | Faz a lista ocupar o espaço necessário                       |
 | `ListView.builder`  | Cria a lista de forma dinâmica com base nos dados dos jogos  |
-| `Card`              | Dá destaque a cada jogo, com sombra e formato de card        |
+| `Card`              | cria um card para organização de cada item                   |
 | `ListTile`          | Estrutura de cada item (imagem, textos, ação ao clicar)      |
 | `CircleAvatar`      | Mostra a imagem do jogo em formato circular                  |
 | `Navigator.push`    | Leva para a próxima tela quando o usuário toca em um card    |
