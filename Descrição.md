@@ -1,5 +1,7 @@
 #  Tela - Detalhes do Jogo
 
+![Descrição da imagem](https://drive.google.com/file/d/1WCERbARC4lFGcSK1kn0cQ64Co4zx9gZl)
+
 ##  Funcionalidades  
 A tela mostra informações completas do jogo escolhido, permitindo que o usuário:  
 - Veja o **nome**, **sinopse** e **imagem de capa**  
