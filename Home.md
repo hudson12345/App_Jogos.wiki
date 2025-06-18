@@ -1,35 +1,41 @@
-
 # 🎮 Tela - Lista de Jogos
 
-## 📲 Funcionalidades
-A tela **"Jogos"** do app permite com que o usuário:
-- Visualize uma **lista de jogos**.
-- Acessar mais detalhes de cada jogo clicando no card.
+## 📲 Função
+
+Essa é a primeira tela do app, onde o usuário encontra uma **lista de jogos**. dando para **navegar entre os cards** e, ao tocar em algum deles, o app leva para uma nova tela com **detalhes daquele jogo**: trailer, descrição, imagens...
 
 ---
 
-## 🧱 Estrutura de Interface
+## 🧱 Organização da tela
 
-### 🔹 AppBar
-- Título: "Jogos"
+### 🔹 Barra Superior (AppBar)
+- Mostra o título "**App Jogos**", centralizado.
+- Tem um fundo roxo.
 
-### 🎮 Lista de Jogos
-Cada item da lista inclui:
-- Uma **imagem de capa**
-- Nome do jogo
-- Ícone de seta para mais detalhes
+### 🕹️ Lista de Jogos
+Cada jogo aparece num **card**, com:
+
+- Uma imagem de capa (em formato circular)
+- O nome do jogo em destaque
+- O nome da empresa que produziu o jogo
+- Um toque no card abre a página com todos os detalhes
 
 ---
 
-## 💡 Principais Widgets Utilizados
+## 💡 O que foi usado para construir essa tela?
 
-| Widget                  | Finalidade                                                                 |
-|--------------------------|---------------------------------------------------------------------------|
-| `Scaffold`              | Estrutura base da tela                                                     |
-| `AppBar`                | Título "Jogos"                                                             |
-| `Card`                  | Cada jogo é exibido em um card com sombra e bordas arredondadas            |
-| `Row`                   | Organiza a imagem, informações e o ícone de seta na horizontal             |
-| `Column`                | Organiza textos verticalmente dentro de cada item                          |
-| `Image.network`         | Mostra a imagem de capa do jogo                                            |
-| `Text`                  | Mostra o título do jogo                                                    |
-| `Icon`                  | Ícone de seta para a próxima aba que detalha o jogo                        |
+principais widgets usados para montar a interface no Flutter:
+
+| Widget             | Pra que serve                                                 |
+|--------------------|---------------------------------------------------------------|
+| `MaterialApp`       | É a base da aplicação Flutter                                |
+| `Scaffold`          | Estrutura geral da tela — como um esqueleto                  |
+| `AppBar`            | A barra no topo com o título do app                          |
+| `Center`            | Centraliza os elementos na tela                              |
+| `Column`            | Organiza os elementos verticalmente                          |
+| `Expanded`          | Faz a lista ocupar o espaço necessário                       |
+| `ListView.builder`  | Cria a lista de forma dinâmica com base nos dados dos jogos  |
+| `Card`              | Dá destaque a cada jogo, com sombra e formato de card        |
+| `ListTile`          | Estrutura de cada item (imagem, textos, ação ao clicar)      |
+| `CircleAvatar`      | Mostra a imagem do jogo em formato circular                  |
+| `Navigator.push`    | Leva para a próxima tela quando o usuário toca em um card    |
