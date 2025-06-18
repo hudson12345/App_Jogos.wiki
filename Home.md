@@ -1,18 +1,18 @@
-# 🎮 Tela - Lista de Jogos
+#  Tela - Lista de Jogos
 
-## 📲 Função
+##  Função
 
 Essa é a primeira tela do app, onde o usuário encontra uma **lista de jogos**. dando para **navegar entre os cards** e, ao tocar em algum deles, o app leva para uma nova tela com **detalhes daquele jogo**: trailer, descrição, imagens...
 
 ---
 
-## 🧱 Organização da tela
+##  Organização da tela
 
-### 🔹 Barra Superior (AppBar)
+###  Barra Superior (AppBar)
 - Mostra o título "**App Jogos**", centralizado.
 - Tem um fundo roxo.
 
-### 🕹️ Lista de Jogos
+###  Lista de Jogos
 Cada jogo aparece num **card**, com:
 
 - Uma imagem de capa (em formato circular)
@@ -22,7 +22,7 @@ Cada jogo aparece num **card**, com:
 
 ---
 
-## 💡 O que foi usado para construir essa tela?
+##  O que foi usado para construir essa tela?
 
 principais widgets usados para montar a interface no Flutter:
 
