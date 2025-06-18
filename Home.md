@@ -22,11 +22,9 @@ Cada jogo aparece num **card**, com:
 
 ---
 
-##  O que foi usado para construir essa tela?
+##  principais widgets usados para montar a interface no Flutter:
 
-principais widgets usados para montar a interface no Flutter:
-
-| Widget             | Pra que serve                                                 |
+| Widget             | Função                                                        |
 |--------------------|---------------------------------------------------------------|
 | `MaterialApp`       | É a base da aplicação Flutter                                |
 | `Scaffold`          | Estrutura geral da tela                                      |
