@@ -1,22 +1,22 @@
-# 🕹️ Tela - Detalhes do Jogo
+#  Tela - Detalhes do Jogo
 
-## 📲 Funcionalidades  
-Esta tela exibe informações completas do jogo selecionado, permitindo que o usuário:  
+##  Funcionalidades  
+A tela mostra informações completas do jogo escolhido, permitindo que o usuário:  
 - Veja o **nome**, **sinopse** e **imagem de capa**  
-- Acesse dados como **gênero**, **empresa**, e **data de lançamento**  
+- Acesse dados como **gênero do jogo**, **empresa** e **data de lançamento**  
 - Abra o **trailer do jogo** em um link externo  
-- Navegue para a **galeria de imagens** do jogo  
+- Navegue para a aba de **galeria de imagens** do jogo  
 
 ---
 
-## 🧱 Estrutura de Interface
+##  Estrutura da Interface
 
-### 🔹 AppBar  
-- Exibe o título da tela (`Segunda Tela`) com cor personalizada  
+###  AppBar  
+- Mostra o título da tela (`Segunda Tela`)
 
-### 🖼️ Conteúdo Principal (Column)
-- **Nome do jogo** com destaque  
-- **Data de lançamento** formatada como `dd/mm/aaaa`  
+###  Conteúdo Principal (Column)
+- **Nome do jogo** 
+- **Data de lançamento**
 - **Empresa desenvolvedora**  
 - **Gênero**  
 - **Sinopse** descritiva  
@@ -26,12 +26,12 @@ Esta tela exibe informações completas do jogo selecionado, permitindo que o us
 
 ---
 
-## 💡 Principais Widgets Utilizados
+##  Principais Widgets Utilizados
 
 | Widget           | Função                                                                 |
 |------------------|------------------------------------------------------------------------|
 | `Scaffold`       | Estrutura base da tela                                                 |
-| `AppBar`         | Barra superior com título e cor personalizada                          |
+| `AppBar`         | Barra superior com título                                              |
 | `Center`         | Centraliza o conteúdo na tela                                          |
 | `Column`         | Organiza os widgets verticalmente                                      |
 | `Text`           | Exibe o nome, data, empresa, gênero e sinopse                          |
