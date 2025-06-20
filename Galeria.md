@@ -1,7 +1,7 @@
 
 #  Tela - Galeria de Imagens
 
-![Tela Galeria de Imagens](https://drive.google.com/uc?export=view&id=1Mas0c-D2FketsDWbNEaaI36hbdyjpGHv)
+![](https://drive.google.com/uc?export=view&id=1Mas0c-D2FketsDWbNEaaI36hbdyjpGHv)
 
 ##  Funcionalidades  
 Essa tela mostra uma galeria com imagens adicionais do jogo escolhido.  
