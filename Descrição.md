@@ -1,6 +1,6 @@
 #  Tela - Detalhes do Jogo
 
-![Tela Detalhes do Jogo](https://drive.google.com/uc?export=view&id=1WCERbARC4lFGcSK1kn0cQ64Co4zx9gZl)
+![Tela Detalhes do Jogo](https://drive.google.com/uc?export=view&id=1j67-nIcVOIsh3wvwkBJyV0Rgl5Xb7787)
 
 ##  Funcionalidades  
 A tela mostra informações completas do jogo escolhido, permitindo que o usuário:  
